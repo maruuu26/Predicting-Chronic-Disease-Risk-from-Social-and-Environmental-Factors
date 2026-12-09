@@ -1,0 +1,9 @@
+target,model,R2,RMSE,MAE
+diabetes,Linear regression,0.686,2.226,1.639
+diabetes,Lasso,0.689,2.221,1.618
+diabetes,Random forest,0.801,1.779,1.306
+diabetes,XGBoost,0.814,1.723,1.267
+asthma,Linear regression,0.237,1.126,0.873
+asthma,Lasso,0.227,1.134,0.879
+asthma,Random forest,0.269,1.095,0.848
+asthma,XGBoost,0.301,1.071,0.829
