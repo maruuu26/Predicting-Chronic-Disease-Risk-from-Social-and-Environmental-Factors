@@ -1,0 +1,5 @@
+target,model,R2,RMSE,MAE
+diabetes,Linear regression (baseline),0.685,2.233,1.642
+diabetes,Random forest,0.792,1.818,1.341
+asthma,Linear regression (baseline),0.222,1.123,0.868
+asthma,Random forest,0.286,1.074,0.827
