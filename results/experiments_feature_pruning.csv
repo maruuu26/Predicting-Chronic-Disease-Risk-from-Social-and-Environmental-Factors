@@ -1,0 +1,9 @@
+target,feature set,original folds,shuffled split 1,shuffled split 2,shuffled split 3,average
+diabetes,A: current (food + PM2.5 + ozone + HPSA),0.514,0.504,0.529,0.534,0.52
+diabetes,B: drop ozone,0.536,0.514,0.537,0.543,0.533
+diabetes,C: drop ozone and food access,0.534,0.51,0.534,0.541,0.53
+diabetes,"D: drop ozone, food access and HPSA",0.532,0.509,0.533,0.542,0.529
+asthma,A: current (food + PM2.5 + ozone + HPSA),0.164,0.18,0.285,0.228,0.214
+asthma,B: drop ozone,0.228,0.152,0.244,0.241,0.216
+asthma,C: drop ozone and food access,0.226,0.152,0.234,0.233,0.211
+asthma,"D: drop ozone, food access and HPSA",0.234,0.151,0.239,0.24,0.216
