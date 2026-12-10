@@ -1,0 +1,7 @@
+target,feature set,R2,R2_std,RMSE
+diabetes,All features,0.8,0.016,1.782
+diabetes,Without CDC inputs,0.498,0.047,2.821
+diabetes,Changeable only,0.121,0.092,3.731
+asthma,All features,0.251,0.234,1.094
+asthma,Without CDC inputs,0.136,0.172,1.186
+asthma,Changeable only,-0.112,0.226,1.343
