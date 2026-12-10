@@ -42,15 +42,20 @@ Each notebook saves its output to `data/processed/` or `results/` for the next o
 
 ## Quick start (no API key needed)
 
-The processed data files in `data/processed/` are included in the repo. To reproduce the results without downloading anything, run notebooks `05`, `06`, `07` and `08` in order. Notebook `04` rebuilds the merged table from the processed files, but it needs an internet connection the first time, to download a Census file that links 2010 tracts to 2020 tracts.
+The processed data files in `data/processed/` are included in the repo. To reproduce the results without downloading anything, run notebooks `05`, `06`, `07` and `08` in order. Notebook `04` rebuilds the merged table from the processed files, but it needs an internet connection the first time, to download a Census file that links 2010 tracts to 2020 tracts. Notebooks 06 and 07 take several minutes to run.
 
 Notebooks 01 to 03d download and clean the raw data. You only need them to rebuild the processed files from scratch.
+
+The "Alternatives tried" sections at the bottom of 03a to 03d use the merged table from notebook 04, so run 04 before rerunning those sections.
 
 Tables and figures are saved to `results/` and `figures/`.
 
 ## How to set up and run
 
-We tested this on Python 3.11 and 3.14.
+We tested this on Python 3.11 and 3.14. Download the repo (green **Code** button > **Download ZIP**, then unzip) or clone it:
+
+    git clone https://github.com/maruuu26/Predicting-Chronic-Disease-Risk-from-Social-and-Environmental-Factors.git
+    cd Predicting-Chronic-Disease-Risk-from-Social-and-Environmental-Factors
 
     python3 -m venv .venv
     source .venv/bin/activate
@@ -58,6 +63,8 @@ We tested this on Python 3.11 and 3.14.
     jupyter lab
 
 The notebooks use relative paths, so start Jupyter from the main project folder and run each notebook from inside `notebooks/`.
+
+Then open the `notebooks/` folder and run 05, 06, 07 and 08 in order (see Quick start).
 
 ## Rebuilding the data from scratch
 
@@ -70,4 +77,4 @@ The notebooks use relative paths, so start Jupyter from the main project folder 
 
 ## Notes
 - The CDC PLACES rates are model-based estimates, built partly from age, race and education. Notebook 07 tests how much our scores depend on those inputs.
-- Do not commit the `.env` file. It is listed in `.gitignore`
+- Do not commit the `.env` file. It is listed in `.gitignore`.
