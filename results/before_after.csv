@@ -1,0 +1,5 @@
+target,version,R2,RMSE,MAE
+diabetes,Interim (3 sources),0.792,1.818,1.341
+asthma,Interim (3 sources),0.286,1.074,0.827
+diabetes,Now (6 sources),0.801,1.779,1.306
+asthma,Now (6 sources),0.269,1.095,0.848

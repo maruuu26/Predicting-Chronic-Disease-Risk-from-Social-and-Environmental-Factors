@@ -1,0 +1,5 @@
+target,split,R2,RMSE,MAE
+diabetes,Random split,0.851,1.555,1.129
+diabetes,Grouped by state,0.814,1.723,1.267
+asthma,Random split,0.706,0.746,0.563
+asthma,Grouped by state,0.301,1.071,0.829

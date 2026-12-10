@@ -1,0 +1,11 @@
+target,feature_set,R2,RMSE,MAE
+diabetes,1. Socioeconomic,0.8,1.786,1.323
+diabetes,2. + Food access,0.804,1.765,1.304
+diabetes,3. + Environment & healthcare (all),0.814,1.723,1.267
+diabetes,4. All minus CDC inputs,0.541,2.703,1.928
+diabetes,5. Changeable factors only,0.291,3.356,2.43
+asthma,1. Socioeconomic,0.306,1.069,0.823
+asthma,2. + Food access,0.322,1.057,0.813
+asthma,3. + Environment & healthcare (all),0.301,1.071,0.829
+asthma,4. All minus CDC inputs,0.164,1.176,0.918
+asthma,5. Changeable factors only,-0.061,1.323,1.033
