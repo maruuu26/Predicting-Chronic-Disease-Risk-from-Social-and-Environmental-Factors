@@ -1,0 +1,18 @@
+,diabetes mean rank,diabetes best-worst,diabetes in top 5,asthma mean rank,asthma best-worst,asthma in top 5
+pct_bachelors_plus,1.0,1 to 1,5,1.4,1 to 2,5
+pct_nonwhite,2.4,2 to 3,5,3.6,3 to 5,5
+pct_age_65_plus,2.6,2 to 3,5,8.2,6 to 9,0
+median_income,4.0,4 to 4,5,1.6,1 to 2,5
+pct_poverty,5.0,5 to 5,5,3.8,3 to 4,5
+ozone,6.2,6 to 7,0,5.0,3 to 7,4
+pm25,7.2,6 to 9,0,6.4,6 to 8,0
+walk_index,8.0,8 to 8,0,11.6,11 to 13,0
+hpsa_shortage,9.4,7 to 11,0,12.8,10 to 15,0
+pct_far_from_store_1mi,9.6,9 to 10,0,12.6,12 to 15,0
+pct_uninsured,11.4,10 to 14,0,6.6,5 to 7,1
+urban,12.6,12 to 14,0,16.0,16 to 16,0
+pct_far_from_store_10mi,12.8,11 to 14,0,14.0,13 to 15,0
+pct_no_vehicle,13.0,11 to 15,0,8.4,8 to 9,0
+pct_rent_burdened,15.0,14 to 16,0,13.8,13 to 15,0
+pct_unemployed,15.8,15 to 16,0,10.2,10 to 11,0
+low_food_access,17.0,17 to 17,0,17.0,17 to 17,0

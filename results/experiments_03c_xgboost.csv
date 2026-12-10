@@ -1,0 +1,11 @@
+target,walkability version,XGBoost R2,R2_std
+diabetes,no walkability,0.501,0.036
+diabetes,official index (population-weighted),0.514,0.035
+diabetes,simple-average index,0.511,0.038
+diabetes,index + transit share,0.515,0.034
+diabetes,"components, no index",0.524,0.04
+asthma,no walkability,0.139,0.15
+asthma,official index (population-weighted),0.159,0.136
+asthma,simple-average index,0.163,0.132
+asthma,index + transit share,0.163,0.135
+asthma,"components, no index",0.18,0.13

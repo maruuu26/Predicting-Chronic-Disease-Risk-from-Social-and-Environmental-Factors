@@ -1,7 +1,11 @@
-target,feature set,R2,R2_std,RMSE
-diabetes,All features,0.8,0.016,1.782
-diabetes,Without CDC inputs,0.498,0.047,2.821
-diabetes,Changeable only,0.121,0.092,3.731
-asthma,All features,0.251,0.234,1.094
-asthma,Without CDC inputs,0.136,0.172,1.186
-asthma,Changeable only,-0.112,0.226,1.343
+target,feature set,R2,R2_std
+diabetes,mean baseline (no features),-0.02,0.022
+diabetes,all 17 features,0.816,0.009
+diabetes,"minus the 3 CDC inputs (age, race, education)",0.543,0.032
+diabetes,minus CDC inputs and poverty (stricter),0.512,0.037
+diabetes,changeable factors only (9),0.301,0.067
+asthma,mean baseline (no features),-0.203,0.132
+asthma,all 17 features,0.299,0.172
+asthma,"minus the 3 CDC inputs (age, race, education)",0.174,0.143
+asthma,minus CDC inputs and poverty (stricter),0.161,0.137
+asthma,changeable factors only (9),-0.012,0.138

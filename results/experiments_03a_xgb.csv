@@ -1,0 +1,17 @@
+target,version,R2,R2_std
+diabetes,no food access,0.516,0.03
+diabetes,driving 1-mile share only,0.514,0.035
+diabetes,driving 10-mile share only,0.514,0.034
+diabetes,USDA flag only,0.514,0.034
+diabetes,driving 1 + 10 + flag (current),0.512,0.037
+diabetes,"all driving cutoffs (0.5, 1, 10, 20)",0.51,0.042
+diabetes,low-income + low-access flag,0.512,0.036
+diabetes,straight-line 1 + 10 shares,0.514,0.033
+asthma,no food access,0.15,0.14
+asthma,driving 1-mile share only,0.154,0.142
+asthma,driving 10-mile share only,0.152,0.138
+asthma,USDA flag only,0.159,0.133
+asthma,driving 1 + 10 + flag (current),0.157,0.141
+asthma,"all driving cutoffs (0.5, 1, 10, 20)",0.16,0.14
+asthma,low-income + low-access flag,0.155,0.131
+asthma,straight-line 1 + 10 shares,0.164,0.127

@@ -1,0 +1,13 @@
+target,shortage definition,linear R2,XGBoost R2,classifier AUC
+diabetes,no shortage variable,0.405,0.511,0.898
+diabetes,"broad, tract + county (Steven's)",0.406,0.512,0.898
+diabetes,"strict, tract + county",0.417,0.52,0.899
+diabetes,"broad, tract only",0.403,0.519,0.898
+diabetes,"broad, county only",0.406,0.511,0.898
+diabetes,broad + partial-county flag,0.405,0.512,0.898
+asthma,no shortage variable,0.12,0.17,0.78
+asthma,"broad, tract + county (Steven's)",0.113,0.161,0.777
+asthma,"strict, tract + county",0.121,0.175,0.782
+asthma,"broad, tract only",0.116,0.167,0.779
+asthma,"broad, county only",0.12,0.166,0.78
+asthma,broad + partial-county flag,0.146,0.186,0.791

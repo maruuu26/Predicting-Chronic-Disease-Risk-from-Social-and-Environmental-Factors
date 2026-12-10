@@ -1,0 +1,15 @@
+target,feature group,R2,R2_std
+diabetes,"CDC inputs (age, race, education)",0.656,0.065
+diabetes,"economic (income, poverty, unemployment, rent burden)",0.499,0.039
+diabetes,"health care access (uninsured, no vehicle, shortage area)",0.237,0.098
+diabetes,food access (3 variables),0.03,0.025
+diabetes,"environment (PM2.5, ozone, walkability, urban)",-0.054,0.077
+diabetes,CDC inputs + economic,0.789,0.022
+diabetes,everything except CDC inputs,0.543,0.032
+asthma,"CDC inputs (age, race, education)",0.09,0.1
+asthma,"economic (income, poverty, unemployment, rent burden)",0.167,0.106
+asthma,"health care access (uninsured, no vehicle, shortage area)",-0.091,0.088
+asthma,food access (3 variables),-0.177,0.148
+asthma,"environment (PM2.5, ozone, walkability, urban)",-0.283,0.203
+asthma,CDC inputs + economic,0.299,0.112
+asthma,everything except CDC inputs,0.174,0.143
