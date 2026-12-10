@@ -1,0 +1,11 @@
+target,walkability version,linear R2,AUC,avg precision
+diabetes,no walkability,0.401,0.897,0.756
+diabetes,official index (population-weighted),0.406,0.898,0.761
+diabetes,simple-average index,0.405,0.898,0.761
+diabetes,index + transit share,0.406,0.899,0.763
+diabetes,"components, no index",0.41,0.9,0.766
+asthma,no walkability,0.111,0.773,0.581
+asthma,official index (population-weighted),0.113,0.777,0.588
+asthma,simple-average index,0.112,0.777,0.588
+asthma,index + transit share,0.111,0.777,0.589
+asthma,"components, no index",0.119,0.782,0.596

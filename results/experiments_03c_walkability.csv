@@ -1,0 +1,11 @@
+target,walkability version,R2,R2_std
+diabetes,no walkability,0.493,0.029
+diabetes,official index (population-weighted),0.508,0.033
+diabetes,simple-average index,0.507,0.034
+diabetes,index + transit share,0.509,0.033
+diabetes,"components, no index",0.52,0.035
+asthma,no walkability,0.135,0.138
+asthma,official index (population-weighted),0.152,0.138
+asthma,simple-average index,0.152,0.138
+asthma,index + transit share,0.156,0.137
+asthma,"components, no index",0.17,0.134
