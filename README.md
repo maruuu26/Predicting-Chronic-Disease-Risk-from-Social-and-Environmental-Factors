@@ -70,4 +70,4 @@ The notebooks use relative paths, so start Jupyter from the main project folder 
 
 ## Notes
 - The CDC PLACES rates are model-based estimates, built partly from age, race and education. Notebook 07 tests how much our scores depend on those inputs.
-- Do not commit the `.env` file. It is listed in `.gitignore`.
+- Do not commit the `.env` file. It is listed in `.gitignore`
